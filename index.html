@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>徐守轩 · 课程作业链接汇总</title>
+<meta name="description" content="《数据资产导论》课程中徐守轩同学提交的全部作品链接汇总">
+<style>
+  :root {
+    --bg: #f6f7f9;
+    --card: #ffffff;
+    --text: #1c2024;
+    --muted: #6b7480;
+    --line: #e4e7ec;
+    --accent: #2f6fed;
+    --accent-soft: #eaf1ff;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #14171a;
+      --card: #1d2125;
+      --text: #eceff2;
+      --muted: #98a2ad;
+      --line: #2c3238;
+      --accent: #6f9bff;
+      --accent-soft: #222b3d;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 0 20px 64px;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC",
+      "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+    line-height: 1.6;
+  }
+  .wrap { max-width: 880px; margin: 0 auto; }
+  header { padding: 48px 0 28px; }
+  h1 { font-size: 28px; margin: 0 0 8px; letter-spacing: .5px; }
+  .meta { color: var(--muted); font-size: 14px; }
+  .meta span + span::before { content: "·"; margin: 0 8px; }
+  .toolbar { margin: 24px 0 8px; }
+  input[type="search"] {
+    width: 100%;
+    padding: 11px 14px;
+    font-size: 15px;
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    background: var(--card);
+    color: var(--text);
+    outline: none;
+  }
+  input[type="search"]:focus { border-color: var(--accent); }
+  section { margin-top: 32px; }
+  h2 {
+    font-size: 15px;
+    font-weight: 600;
+    color: var(--muted);
+    margin: 0 0 12px;
+    padding-left: 10px;
+    border-left: 3px solid var(--accent);
+  }
+  .list { display: grid; gap: 10px; }
+  .item {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    padding: 14px 16px;
+    transition: border-color .15s, transform .15s;
+  }
+  .item:hover { border-color: var(--accent); transform: translateY(-1px); }
+  .title { font-size: 16px; font-weight: 600; margin: 0 0 4px; }
+  .title a { color: var(--text); text-decoration: none; }
+  .title a:hover { color: var(--accent); }
+  .field { font-size: 12px; color: var(--accent); background: var(--accent-soft);
+    display: inline-block; padding: 1px 8px; border-radius: 999px; margin-bottom: 6px; }
+  .url {
+    font-size: 13px;
+    color: var(--muted);
+    word-break: break-all;
+    display: flex;
+    gap: 10px;
+    align-items: flex-start;
+  }
+  .url a { color: var(--muted); text-decoration: none; flex: 1; }
+  .url a:hover { color: var(--accent); text-decoration: underline; }
+  button.copy {
+    flex: none;
+    border: 1px solid var(--line);
+    background: transparent;
+    color: var(--muted);
+    border-radius: 6px;
+    padding: 2px 8px;
+    font-size: 12px;
+    cursor: pointer;
+  }
+  button.copy:hover { border-color: var(--accent); color: var(--accent); }
+  .empty { display: none; text-align: center; color: var(--muted); padding: 40px 0; }
+  footer { margin-top: 48px; color: var(--muted); font-size: 13px; text-align: center; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>徐守轩 · 课程作业链接汇总</h1>
+    <div class="meta">
+      <span>学号 202415008658</span>
+      <span>《数据资产导论》24 城规</span>
+      <span id="count"></span>
+    </div>
+    <div class="toolbar">
+      <input type="search" id="q" placeholder="搜索链接名称或地址…" autocomplete="off">
+    </div>
+  </header>
+
+  <div id="app"></div>
+  <div class="empty" id="empty">没有匹配的链接</div>
+
+  <footer>数据来源：金山文档《数据资产导论-24城规》多维表格</footer>
+</div>
+
+<script>
+const DATA = [
+  { group: "三维模型与全景", name: "海口经济学院的三维模型", field: "海口经济学院的三维模型", url: "https://www.workbuddy.cn/space/d/bahJnmY2Vrc5gjeJDNDl9T?source=2&activity_share_code=dc8bc4b9cc1b0562beb24de96f93a5c8" },
+  { group: "三维模型与全景", name: "东苑食堂三维模型", field: "东苑食堂链接", url: "https://dongyuan-canteen-3d-49260.app.workbuddy.host/?sharecode=W5KRJAPBYL&shareId=7b8d56b7cbb2493fa173dc4effafde95" },
+  { group: "三维模型与全景", name: "haikou_college_viewer（更新后的东苑食堂三维模型）", field: "更新后的东苑食堂三维模型链接", url: "https://www.workbuddy.cn/space/d/XnbFQhJegpcUCnEwvdlrSf?shareId=3fda8ad6-d7bb-4ba0-8ec8-bb500b109403&activity_share_code=e696e94c79a665476a985fcf68a8e7b7&ext2=copy_link" },
+  { group: "三维模型与全景", name: "海经院 720 全景", field: "海经院720全景链接", url: "https://hkec-720-tour.app.workbuddy.host/?sharecode=O3U4GH5WO7" },
+  { group: "三维模型与全景", name: "南洋街三维模型", field: "南洋街三维模型链接", url: "https://4mppdrbv4w1ap.doubao.link/app/app_17kmr1z8cgf" },
+
+  { group: "25 号任务", name: "使用开源项目制作食堂三维模型", field: "25号任务1", url: "https://workbuddy.link/p/0G0yxLhGKVcXeg0OBVf1X0?shareId=ebd4e564-bef1-475e-8caf-352c4e74aeaa&ext2=copy_link" },
+  { group: "25 号任务", name: "东苑食堂一层三维模型开发", field: "25号任务2", url: "https://workbuddy.link/p/K4YcD6yxIlZ28tbEcXTLlP?shareId=764387e4-08ce-4d1a-824a-8ddccf6c8e5c&ext2=copy_link" },
+  { group: "25 号任务", name: "自学 potree-chtemplate 开源项目", field: "25号任务3", url: "https://workbuddy.link/p/E4OsB4sFU48sTJW3QdxtWR?shareId=81c1a683-1b76-4979-a5ee-45be2a9d6aca&ext2=copy_link" },
+  { group: "25 号任务", name: "学习 three.js 并应用于三维模型任务", field: "25号任务4", url: "https://workbuddy.link/p/lpicR83NQiT4X1NNhaqhXO?shareId=8e2fedf8-f00f-4f33-8a73-7a539b2e2f00&ext2=copy_link" },
+  { group: "25 号任务", name: "用 Chili3d 修改东苑食堂 CAD 文件", field: "25号任务5", url: "https://workbuddy.link/p/h4kT3Mk2iZbnd4HIQeg8f0?shareId=c7f65886-72bc-48d9-b561-7b94401b118a&ext2=copy_link" },
+
+  { group: "成果展示与参考案例", name: "东苑食堂三维建模成果展示", field: "任务1的成果", url: "https://www.workbuddy.cn/space/d/2tAdH0Ik2PLMaZeHpOzfh2?shareId=3abec5ac-92d7-45a3-bca1-6caa2f2fa75c&activity_share_code=bd51c3b396190ea9f2be37ecfe54447e&ext2=copy_link" },
+  { group: "成果展示与参考案例", name: "三维大场景与校园三维模型案例", field: "可以借鉴的案例", url: "https://www.workbuddy.cn/space/d/t4kMjcwZBasWGzbxGwthAs?shareId=266a1a2f-e150-4c2d-a7f8-ff84a6a4ab36&activity_share_code=f336f683b3ce54d1af68b7e9bdaf274a&ext2=copy_link" },
+  { group: "成果展示与参考案例", name: "orbit-link（小案例试玩）", field: "小案例的试玩链接", url: "https://www.workbuddy.cn/space/d/tRzEzq3nObazmB7HOi9qS4?shareId=2e6704e7-1bd2-4c33-a41c-aec2395e0ab5&activity_share_code=e753721ce05f4dd14dd78d801067bb5a&ext2=copy_link" },
+
+  { group: "数据采集工具", name: "survey-tool（数据采集工具）", field: "数据采集工具链接", url: "https://www.workbuddy.cn/space/d/wtOIvWCurJpx2DHvhAP6E3?shareId=bdd04360-814f-4194-8758-3cbf2b947488&activity_share_code=a2849cf12e06dfe3fcd17a60118f05e0&ext2=copy_link" },
+  { group: "数据采集工具", name: "采集数据字段说明", field: "采集数据字段是哪些", url: "https://community-survey-53402.app.workbuddy.host/?sharecode=PDKLQCQFLI&shareId=2603e948a3bc4bde848420fb452a3277" },
+  { group: "数据采集工具", name: "南洋小街调研数据表（模仿版.xlsx）", field: "南阳街数据采集表格", url: "https://www.workbuddy.cn/space/d/Wi6DLRPhKdUEl8mg1tSYr2?shareId=ee96f9b8-fc69-490e-bc04-86bf208acd1b&activity_share_code=5d545884aac0e96fb026020305010778&ext2=copy_link" },
+
+  { group: "小应用", name: "手势小游戏", field: "手势识别小应用", url: "https://www.workbuddy.cn/space/d/x0B8yRUMM6IfiK7LIrG6Op?shareId=8feec32c-fb06-444d-b030-e75b0b58db53&activity_share_code=04d5c601734936f701d264283cb2f2aa&ext2=copy_link" }
+];
+
+const app = document.getElementById("app");
+const q = document.getElementById("q");
+const empty = document.getElementById("empty");
+document.getElementById("count").textContent = "共 " + DATA.length + " 条链接";
+
+function esc(s) {
+  return s.replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+}
+
+function render(keyword) {
+  const kw = keyword.trim().toLowerCase();
+  const list = kw
+    ? DATA.filter(d => (d.name + d.field + d.url + d.group).toLowerCase().includes(kw))
+    : DATA;
+
+  const groups = [];
+  list.forEach(d => {
+    let g = groups.find(x => x.name === d.group);
+    if (!g) { g = { name: d.group, items: [] }; groups.push(g); }
+    g.items.push(d);
+  });
+
+  app.innerHTML = groups.map(g => `
+    <section>
+      <h2>${esc(g.name)}（${g.items.length}）</h2>
+      <div class="list">
+        ${g.items.map(d => `
+          <div class="item">
+            <div class="field">${esc(d.field)}</div>
+            <div class="title"><a href="${esc(d.url)}" target="_blank" rel="noopener noreferrer">${esc(d.name)}</a></div>
+            <div class="url">
+              <a href="${esc(d.url)}" target="_blank" rel="noopener noreferrer">${esc(d.url)}</a>
+              <button class="copy" data-url="${esc(d.url)}">复制</button>
+            </div>
+          </div>
+        `).join("")}
+      </div>
+    </section>
+  `).join("");
+
+  empty.style.display = list.length ? "none" : "block";
+}
+
+app.addEventListener("click", e => {
+  const btn = e.target.closest("button.copy");
+  if (!btn) return;
+  navigator.clipboard.writeText(btn.dataset.url).then(() => {
+    const old = btn.textContent;
+    btn.textContent = "已复制";
+    setTimeout(() => { btn.textContent = old; }, 1200);
+  });
+});
+
+q.addEventListener("input", () => render(q.value));
+render("");
+</script>
+</body>
+</html>
